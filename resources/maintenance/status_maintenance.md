@@ -2,6 +2,7 @@
 
 ## Potentially Abandoned:
 - [WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge)
+- [Fooocus](https://github.com/lllyasviel/Fooocus)
 - [GPT crawler](https://github.com/BuilderIO/gpt-crawler)
 - [GPT4ALL](https://github.com/nomic-ai/gpt4all)
 - [R2R](https://github.com/SciPhi-AI/R2R)
@@ -9,6 +10,7 @@
 - [Persepolis](https://github.com/persepolisdm/persepolis)
 - [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions)
 - [Quill](https://github.com/slab/quill)
+- [Script Kit](https://github.com/johnlindquist/kit)
 - [Second Me](https://github.com/mindverse/Second-Me)
 - [GitHub Desktop - The Linux Fork](https://github.com/shiftkey/desktop)
 - [CodiMD](https://github.com/hackmdio/codimd)
@@ -21,6 +23,7 @@
 - [percollate](https://github.com/danburzo/percollate)
 
 ## Archived:
+- [Ueli](https://github.com/oliverschwendener/ueli)
 - [windsurf.vim](https://github.com/Exafunction/windsurf.vim)
 - [UI-TARS](https://github.com/bytedance/UI-TARS-desktop)
 - [Soft Serve](https://github.com/charmbracelet/soft-serve)
@@ -36,6 +39,7 @@ _None_
 - Spotube (Moved to: https://github.com/team-spotube/spotube)
 - Supersonic (Moved to: https://github.com/supersonic-app/supersonic)
 - Homer (Moved to: https://github.com/homer-dashboard/homer)
+- Sandstorm (Moved to: https://github.com/sandstorm-org/sandstorm)
 - WSL Manager (Moved to: https://github.com/bostrot/wslmanager)
 - Omarchy (Moved to: https://github.com/omacom/omarchy)
 - WinBoat (Moved to: https://github.com/winboat-org/winboat)
