@@ -2465,7 +2465,7 @@
         {
             "name": "Sandstorm",
             "description": "",
-            "repo_url": "https://github.com/sandstorm-io/sandstorm",
+            "repo_url": "https://github.com/sandstorm-org/sandstorm",
             "tags": [],
             "platforms": [
                 "selfhost"
