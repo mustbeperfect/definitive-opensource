@@ -20,9 +20,9 @@
 - [Plash](https://github.com/sindresorhus/Plash)
 - [Phoenix](https://github.com/kasper/phoenix)
 - [A/B Street](https://github.com/a-b-street/abstreet)
-- [percollate](https://github.com/danburzo/percollate)
 
 ## Archived:
+- [TabbyML](https://github.com/TabbyML/tabby)
 - [Ueli](https://github.com/oliverschwendener/ueli)
 - [windsurf.vim](https://github.com/Exafunction/windsurf.vim)
 - [UI-TARS](https://github.com/bytedance/UI-TARS-desktop)
@@ -35,6 +35,7 @@ _None_
 
 ## Rebranded / Moved:
 - LibreChat (Moved to: https://github.com/LibreChat-AI/LibreChat)
+- R2R (Moved to: https://github.com/ehl-markets/R2R)
 - Pelican Panel (Moved to: https://github.com/pelican/panel)
 - Spotube (Moved to: https://github.com/team-spotube/spotube)
 - Supersonic (Moved to: https://github.com/supersonic-app/supersonic)
