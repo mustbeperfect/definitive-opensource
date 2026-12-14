@@ -4602,18 +4602,6 @@
             "license": ""
         },
         {
-            "name": "Ueli",
-            "description": "",
-            "repo_url": "https://github.com/oliverschwendener/ueli",
-            "tags": [],
-            "platforms": [
-                "cross"
-            ],
-            "category": "launcher",
-            "flags": [],
-            "license": ""
-        },
-        {
             "name": "Sol",
             "description": "",
             "repo_url": "https://github.com/ospfranco/sol",
