@@ -15,6 +15,7 @@
 - [GitHub Desktop - The Linux Fork](https://github.com/shiftkey/desktop)
 - [CodiMD](https://github.com/hackmdio/codimd)
 - [fullmoon](https://github.com/mainframecomputer/fullmoon-ios)
+- [Pinchflat](https://github.com/kieraneglin/pinchflat)
 - [STORM](https://github.com/stanford-oval/storm)
 - [Glass](https://github.com/pickle-com/glass)
 - [Plash](https://github.com/sindresorhus/Plash)
