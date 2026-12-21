@@ -988,20 +988,6 @@
             "license": ""
         },
         {
-            "name": "TabbyML",
-            "description": "",
-            "repo_url": "https://github.com/TabbyML/tabby",
-            "tags": [],
-            "platforms": [
-                "selfhost",
-                "vscode",
-                "jetbrains"
-            ],
-            "category": "code-assistant",
-            "flags": [],
-            "license": ""
-        },
-        {
             "name": "Continue",
             "description": "",
             "repo_url": "https://github.com/continuedev/continue",
