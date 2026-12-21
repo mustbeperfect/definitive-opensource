@@ -4,15 +4,15 @@
             "name": "Grimoire",
             "repo_url": "https://github.com/goniszewski/grimoire",
             "note": "Potentially abandoned",
-            "last_commit": "12/11/2026",
-            "stars": 2907
+            "last_commit": "12/17/2026",
+            "stars": 2909
         },
         {
             "name": "Cerebro",
             "repo_url": "https://github.com/cerebroapp/cerebro",
             "note": "Potentially abandoned",
             "last_commit": "12/08/2026",
-            "stars": 8575
+            "stars": 8578
         },
         {
             "name": "Yacht",
@@ -26,70 +26,70 @@
             "repo_url": "https://github.com/mbrlabs/Lorien",
             "note": "Potentially abandoned",
             "last_commit": "09/22/2025",
-            "stars": 6920
+            "stars": 6921
         },
         {
             "name": "Pinry",
             "repo_url": "https://github.com/pinry/pinry",
             "note": "Potentially abandoned",
-            "last_commit": "11/26/2026",
-            "stars": 3445
+            "last_commit": "12/15/2026",
+            "stars": 3449
         },
         {
             "name": "Weylus",
             "repo_url": "https://github.com/H-M-H/Weylus",
             "note": "Potentially abandoned",
             "last_commit": "04/22/2026",
-            "stars": 9863
+            "stars": 9890
         },
         {
             "name": "WindTerm",
             "repo_url": "https://github.com/kingToolbox/WindTerm",
             "note": "Potentially abandoned",
             "last_commit": "03/11/2025",
-            "stars": 32865
+            "stars": 32896
         },
         {
             "name": "R&D-Agent",
             "repo_url": "https://github.com/microsoft/RD-Agent",
             "note": "Might not be relevant to this list",
             "last_commit": "12/10/2026",
-            "stars": 15751
+            "stars": 15839
         },
         {
             "name": "Firecamp",
             "repo_url": "https://github.com/firecamp-dev/firecamp",
             "note": "Potentially abandoned",
             "last_commit": "03/04/2026",
-            "stars": 2623
+            "stars": 2650
         },
         {
             "name": "Sidekick",
             "repo_url": "https://github.com/johnbean393/Sidekick",
             "note": "Potentially abandoned",
             "last_commit": "09/30/2026",
-            "stars": 3327
+            "stars": 3325
         },
         {
             "name": "pad.ws",
             "repo_url": "https://github.com/coderamp-labs/pad.ws",
             "note": "Potentially abandoned",
             "last_commit": "08/06/2025",
-            "stars": 4200
+            "stars": 4205
         },
         {
             "name": "AM",
             "repo_url": "https://github.com/ivan-hc/AM",
             "note": "Waiting on maturity",
-            "last_commit": "12/14/2026",
-            "stars": 1499
+            "last_commit": "12/20/2026",
+            "stars": 1508
         },
         {
             "name": "Cartridges",
             "repo_url": "https://github.com/kra-mo/cartridges",
             "note": "Waiting on maturity",
             "last_commit": "09/03/2026",
-            "stars": 819
+            "stars": 820
         },
         {
             "name": "Gauntlet",
@@ -102,42 +102,42 @@
             "name": "Raindrop.io",
             "repo_url": "https://github.com/raindropio/app",
             "note": "Waiting on maturity",
-            "last_commit": "12/11/2026",
-            "stars": 1647
+            "last_commit": "12/18/2026",
+            "stars": 1653
         },
         {
             "name": "Astra Monitor",
             "repo_url": "https://github.com/AstraExt/astra-monitor",
             "note": "Waiting on maturity",
             "last_commit": "10/12/2026",
-            "stars": 588
+            "stars": 589
         },
         {
             "name": "Klee",
             "repo_url": "https://github.com/signerlabs/Klee",
             "note": "Potentially abandoned",
             "last_commit": "11/25/2026",
-            "stars": 1817
+            "stars": 1818
         },
         {
             "name": "Rustpad",
             "repo_url": "https://github.com/ekzhang/rustpad",
             "note": "Potentially abandoned",
             "last_commit": "02/02/2025",
-            "stars": 4091
+            "stars": 4095
         },
         {
             "name": "Slash",
             "repo_url": "https://github.com/yourselfhosted/slash",
             "note": "Potentially abandoned",
             "last_commit": "08/24/2026",
-            "stars": 3192
+            "stars": 3194
         },
         {
             "name": "openHAB",
             "repo_url": "https://github.com/openhab/openhab-distro",
             "note": "Waiting on maturity",
-            "last_commit": "12/13/2026",
+            "last_commit": "12/21/2026",
             "stars": 1386
         },
         {
@@ -145,7 +145,7 @@
             "repo_url": "https://github.com/aleksilassila/reiverr",
             "note": "Potentially abandoned",
             "last_commit": "12/06/2026",
-            "stars": 2368
+            "stars": 2371
         },
         {
             "name": "tillywork",
@@ -159,35 +159,35 @@
             "repo_url": "https://github.com/oh-my-fish/oh-my-fish",
             "note": "Potentially abandoned",
             "last_commit": "09/30/2026",
-            "stars": 11436
+            "stars": 11433
         },
         {
             "name": "TrackWeight",
             "repo_url": "https://github.com/KrishKrosh/TrackWeight",
             "note": "Waiting on maturity",
             "last_commit": "07/27/2025",
-            "stars": 9229
+            "stars": 9228
         },
         {
             "name": "Cartero",
             "repo_url": "https://github.com/danirod/cartero",
             "note": "Waiting on maturity",
             "last_commit": "12/13/2026",
-            "stars": 1075
+            "stars": 1074
         },
         {
             "name": "Yaade",
             "repo_url": "https://github.com/EsperoTech/yaade",
             "note": "Waiting on maturity",
             "last_commit": "09/08/2025",
-            "stars": 1991
+            "stars": 1992
         },
         {
             "name": "Flare",
             "repo_url": "https://github.com/ByteAtATime/flare",
             "note": "Waiting on maturity",
             "last_commit": "01/17/2026",
-            "stars": 1511
+            "stars": 1510
         },
         {
             "name": "OM1",
@@ -200,99 +200,99 @@
             "name": "Nook",
             "repo_url": "https://github.com/nook-browser/Nook",
             "note": "Waiting on maturity",
-            "last_commit": "11/24/2026",
-            "stars": 2097
+            "last_commit": "12/14/2026",
+            "stars": 2101
         },
         {
             "name": "SSH Pilot",
             "repo_url": "https://github.com/mfat/sshpilot",
             "note": "Waiting on maturity",
-            "last_commit": "12/14/2026",
-            "stars": 1183
+            "last_commit": "12/21/2026",
+            "stars": 1192
         },
         {
             "name": "Pi Stats",
             "repo_url": "https://github.com/Bunn/PiStats",
             "note": "Waiting on maturity",
-            "last_commit": "12/10/2026",
+            "last_commit": "12/14/2026",
             "stars": 411
         },
         {
             "name": "Glide Browser",
             "repo_url": "https://github.com/glide-browser/glide",
             "note": "Waiting on maturity",
-            "last_commit": "12/08/2026",
-            "stars": 1522
+            "last_commit": "12/20/2026",
+            "stars": 1525
         },
         {
             "name": "KeepTrack",
             "repo_url": "https://github.com/thkruz/keeptrack.space",
             "note": "Waiting on maturity",
-            "last_commit": "12/14/2026",
-            "stars": 1648
+            "last_commit": "12/21/2026",
+            "stars": 1651
         },
         {
             "name": "Kanri",
             "repo_url": "https://github.com/kanriapp/kanri",
             "note": "Waiting on maturity",
-            "last_commit": "12/13/2026",
-            "stars": 2108
+            "last_commit": "12/19/2026",
+            "stars": 2117
         },
         {
             "name": "RsyncUI",
             "repo_url": "https://github.com/rsyncOSX/RsyncUI",
             "note": "Waiting on maturity",
-            "last_commit": "12/10/2026",
-            "stars": 1521
+            "last_commit": "12/21/2026",
+            "stars": 1525
         },
         {
             "name": "LaunchNext",
             "repo_url": "https://github.com/RoversX/LaunchNext",
             "note": "Waiting on maturity",
-            "last_commit": "12/08/2026",
-            "stars": 3272
+            "last_commit": "12/16/2026",
+            "stars": 3292
         },
         {
             "name": "Osaurus",
             "repo_url": "https://github.com/dinoki-ai/osaurus",
             "note": "Waiting on maturity, potentially vibe coded",
             "last_commit": "02/24/2026",
-            "stars": 40
+            "stars": 41
         },
         {
             "name": "Bananas",
             "repo_url": "https://github.com/mistweaverco/bananas",
             "note": "Potentially abandoned",
-            "last_commit": "12/14/2026",
-            "stars": 6648
+            "last_commit": "12/16/2026",
+            "stars": 6642
         },
         {
             "name": "Mochi Diffusion",
             "repo_url": "https://github.com/MochiDiffusion/MochiDiffusion",
             "note": "Potentially abandoned",
             "last_commit": "12/06/2026",
-            "stars": 7983
+            "stars": 7982
         },
         {
             "name": "polaris",
             "repo_url": "https://github.com/agersant/polaris",
             "note": "Potentially abandoned",
             "last_commit": "12/11/2026",
-            "stars": 2753
+            "stars": 2756
         },
         {
             "name": "Clop",
             "repo_url": "https://github.com/FuzzyIdeas/Clop",
             "note": "Potentially abandoned",
-            "last_commit": "12/14/2026",
-            "stars": 1917
+            "last_commit": "12/16/2026",
+            "stars": 1922
         },
         {
             "name": "Taiga Docker",
             "repo_url": "https://github.com/taigaio/taiga-docker",
             "note": "Waiting on maturity",
             "last_commit": "10/13/2025",
-            "stars": 2181
+            "stars": 2182
         },
         {
             "name": "Presentator",
@@ -305,57 +305,57 @@
             "name": "Ora Browser",
             "repo_url": "https://github.com/the-ora/browser",
             "note": "Waiting on maturity",
-            "last_commit": "12/14/2026",
-            "stars": 2241
+            "last_commit": "12/20/2026",
+            "stars": 2233
         },
         {
             "name": "Vividl",
             "repo_url": "https://github.com/Bluegrams/Vividl",
             "note": "Potentially abandoned",
             "last_commit": "03/10/2026",
-            "stars": 1323
+            "stars": 1324
         },
         {
             "name": "ytdlp-interface",
             "repo_url": "https://github.com/ErrorFlynn/ytdlp-interface",
             "note": "Waiting on maturity",
-            "last_commit": "12/14/2026",
-            "stars": 3502
+            "last_commit": "12/17/2026",
+            "stars": 3524
         },
         {
             "name": "Blender Launcher V2",
             "repo_url": "https://github.com/Victor-IX/Blender-Launcher-V2",
             "note": "Waiting on maturity",
-            "last_commit": "12/14/2026",
-            "stars": 756
+            "last_commit": "12/21/2026",
+            "stars": 760
         },
         {
             "name": "Lenovo Legion Toolkit",
             "repo_url": "https://github.com/XKaguya/LenovoLegionToolkit",
             "note": "Waiting on maturity",
             "last_commit": "12/02/2026",
-            "stars": 71
+            "stars": 70
         },
         {
             "name": "Lepton",
             "repo_url": "https://github.com/hackjutsu/Lepton",
             "note": "Potentially abandoned",
-            "last_commit": "12/07/2026",
-            "stars": 10355
+            "last_commit": "12/18/2026",
+            "stars": 10353
         },
         {
             "name": "Petrichor",
             "repo_url": "https://github.com/kushalpandya/Petrichor",
             "note": "Waiting on maturity",
             "last_commit": "11/28/2026",
-            "stars": 1810
+            "stars": 1819
         },
         {
             "name": "BLEUnlock",
             "repo_url": "https://github.com/ts1/BLEUnlock",
             "note": "Potentially abandoned",
             "last_commit": "07/12/2024",
-            "stars": 4564
+            "stars": 4566
         }
     ]
 }
