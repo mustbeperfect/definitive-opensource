@@ -1002,19 +1002,6 @@
             "license": ""
         },
         {
-            "name": "Continue",
-            "description": "",
-            "repo_url": "https://github.com/continuedev/continue",
-            "tags": [],
-            "platforms": [
-                "vscode",
-                "jetbrains"
-            ],
-            "category": "code-assistant",
-            "flags": [],
-            "license": ""
-        },
-        {
             "name": "Cline",
             "description": "",
             "repo_url": "https://github.com/cline/cline",
