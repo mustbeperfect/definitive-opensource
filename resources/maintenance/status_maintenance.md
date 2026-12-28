@@ -24,6 +24,7 @@
 
 ## Archived:
 - [TabbyML](https://github.com/TabbyML/tabby)
+- [Hammerspoon](https://github.com/Hammerspoon/hammerspoon)
 - [Ueli](https://github.com/oliverschwendener/ueli)
 - [windsurf.vim](https://github.com/Exafunction/windsurf.vim)
 - [UI-TARS](https://github.com/bytedance/UI-TARS-desktop)
@@ -42,6 +43,7 @@ _None_
 - Supersonic (Moved to: https://github.com/supersonic-app/supersonic)
 - Homer (Moved to: https://github.com/homer-dashboard/homer)
 - Sandstorm (Moved to: https://github.com/sandstorm-org/sandstorm)
+- audiobookshelf (Moved to: https://github.com/audiobookshelf/audiobookshelf)
 - WSL Manager (Moved to: https://github.com/bostrot/wslmanager)
 - Omarchy (Moved to: https://github.com/omacom/omarchy)
 - WinBoat (Moved to: https://github.com/winboat-org/winboat)
