@@ -2538,7 +2538,7 @@
         {
             "name": "audiobookshelf",
             "description": "",
-            "repo_url": "https://github.com/advplyr/audiobookshelf",
+            "repo_url": "https://github.com/audiobookshelf/audiobookshelf",
             "tags": [],
             "platforms": [
                 "ios",
