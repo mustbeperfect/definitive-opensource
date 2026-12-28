@@ -4260,18 +4260,6 @@
             "license": ""
         },
         {
-            "name": "Hammerspoon",
-            "description": "",
-            "repo_url": "https://github.com/Hammerspoon/hammerspoon",
-            "tags": [],
-            "platforms": [
-                "macos"
-            ],
-            "category": "automation",
-            "flags": [],
-            "license": ""
-        },
-        {
             "name": "Script Kit",
             "description": "",
             "repo_url": "https://github.com/johnlindquist/kit",
