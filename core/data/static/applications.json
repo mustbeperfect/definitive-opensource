@@ -269,7 +269,7 @@
         },
         {
             "name": "Firecrawl",
-            "description": "",
+            "description": "Open-source web Search, Scrape, Parse, Crawl, Map, Interact, Agent, and Monitor turning websites into clean Markdown or structured data, paired with data providers in Firecrawl Alexandria (https://alexandria.firecrawl.dev/categories/developer).",
             "repo_url": "https://github.com/firecrawl/firecrawl",
             "tags": [],
             "platforms": [
@@ -277,7 +277,9 @@
                 "selfhost"
             ],
             "category": "information-processing",
-            "flags": [],
+            "flags": [
+                "custom-description"
+            ],
             "license": ""
         },
         {
